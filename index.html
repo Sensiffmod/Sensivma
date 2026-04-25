@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SENSIOBMAX.IO - V95 SUPREME</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&display=swap');
+        body { background: #010409; font-family: 'Segoe UI', sans-serif; color: white; margin: 0; overflow-x: hidden; }
+        body::before {
+            content: ""; position: fixed; inset: 0; z-index: -1;
+            background: radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 3px), radial-gradient(white, rgba(255,255,255,.1) 1px, transparent 2px);
+            background-size: 350px 350px, 200px 200px; animation: stars 25s linear infinite; opacity: 0.3;
+        }
+        @keyframes stars { from { background-position: 0 0; } to { background-position: 350px 350px; } }
+        .font-cyber { font-family: 'Orbitron', sans-serif; }
+        .glass { background: rgba(13, 17, 23, 0.95); backdrop-filter: blur(15px); border: 1px solid rgba(255,255,255,0.08); }
+        .popup { position: fixed; inset: 0; background: rgba(0,0,0,0.95); z-index: 100; display: none; align-items: center; justify-content: center; }
+        .btn-click:active { transform: scale(0.96); }
+    </style>
+</head>
+<body>
+
+    <div id="notice-box" class="popup" style="display: flex;">
+        <div class="glass w-[90%] max-w-[340px] p-6 rounded-[2.5rem] border-t-4 border-blue-500 relative shadow-2xl">
+            <button onclick="closeNotice()" class="absolute top-4 right-5 text-gray-500 text-xl font-black">✕</button>
+            <h3 class="font-cyber text-blue-500 font-black mb-4 uppercase italic text-center">Hệ Thống Sensi</h3>
+            <div class="space-y-4 text-[11px] font-bold">
+                <div class="bg-white/5 p-4 rounded-2xl border border-white/5">
+                    <p class="text-blue-400 mb-1 uppercase italic text-center">Giờ Hoạt Động</p>
+                    <p class="text-white text-center">Sáng: 06:00 - 12:00</p>
+                    <p class="text-white text-center">Chiều: 14:00 - 22:00</p>
+                </div>
+                <a href="https://zalo.me/0397208110" target="_blank" class="block w-full bg-blue-600/20 border border-blue-500/50 py-3 rounded-xl text-blue-400 text-center uppercase btn-click">Liên Hệ Admin Huy</a>
+            </div>
+            <button onclick="closeNotice()" class="mt-5 w-full bg-blue-600 py-4 rounded-2xl font-black uppercase text-[10px] btn-click">Truy Cập Ngay</button>
+        </div>
+    </div>
+
+    <div id="main-content">
+        <header class="p-4 flex items-center justify-between glass sticky top-0 z-50">
+            <button onclick="showMenu()" class="text-2xl btn-click text-blue-500">☰</button>
+            <h1 class="text-lg font-black italic text-blue-500 font-cyber uppercase">SensiObMax</h1>
+            <button onclick="showBank100()" class="bg-blue-600 px-4 py-1.5 rounded-full text-[10px] font-black btn-click">NẠP TIỀN</button>
+        </header>
+
+        <main class="p-4 space-y-6 pb-20">
+            <section class="grid grid-cols-2 gap-3">
+                <div onclick="showBank100()" class="glass p-4 rounded-3xl border-b-4 border-blue-500 text-center btn-click">
+                    <p class="text-[9px] font-black uppercase text-blue-400">Gói Fluorite</p>
+                    <p class="text-lg font-black font-cyber text-white">100K</p>
+                    <p class="text-[8px] text-gray-500 italic">Trải nghiệm tuần</p>
+                </div>
+                <div onclick="showBank300()" class="glass p-4 rounded-3xl border-b-4 border-yellow-500 text-center btn-click">
+                    <p class="text-[9px] font-black uppercase text-yellow-400">Gói Fluorite</p>
+                    <p class="text-lg font-black font-cyber text-white">300K</p>
+                    <p class="text-[8px] text-gray-500 italic">Bản Premium tháng</p>
+                </div>
+            </section>
+
+            <section class="space-y-4">
+                <h2 class="text-center text-blue-500 font-black text-[10px] font-cyber tracking-[0.3em] uppercase italic">--- Android Đặc Quyền ---</h2>
+                <div class="grid gap-3">
+                    <div class="glass p-4 rounded-2xl flex justify-between items-center border-l-4 border-green-500">
+                        <div><p class="text-white font-black text-xs uppercase">Aimlock Adr V1</p><p class="text-[9px] text-green-400 font-bold">Giá: 50.000đ</p></div>
+                        <button onclick="showBank100()" class="bg-green-600 px-5 py-2 rounded-xl text-[10px] font-black btn-click">MUA</button>
+                    </div>
+                    <div class="glass p-4 rounded-2xl flex justify-between items-center border-l-4 border-green-500">
+                        <div><p class="text-white font-black text-xs uppercase">Aimlock Adr V2</p><p class="text-[9px] text-green-400 font-bold">Giá: 100.000đ</p></div>
+                        <button onclick="showBank100()" class="bg-green-600 px-5 py-2 rounded-xl text-[10px] font-black btn-click">MUA</button>
+                    </div>
+                    <div class="glass p-4 rounded-2xl flex justify-between items-center border-l-4 border-green-500">
+                        <div><p class="text-white font-black text-xs uppercase">Aimbody Adr Pro</p><p class="text-[9px] text-green-400 font-bold">Giá: 250.000đ</p></div>
+                        <button onclick="showBank300()" class="bg-green-600 px-5 py-2 rounded-xl text-[10px] font-black btn-click">MUA</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="space-y-4">
+                <h2 class="text-center text-gray-500 font-black text-[10px] font-cyber tracking-[0.3em] uppercase italic">--- Sản Phẩm Khác ---</h2>
+                <div class="grid gap-3 opacity-80">
+                    <div class="glass p-4 rounded-2xl flex justify-between items-center">
+                        <div><p class="text-white font-black text-xs uppercase">Aimlock iOS 2.5</p><p class="text-[9px] text-gray-400">🛒 Lượt bán: 1,510</p></div>
+                        <button onclick="showBank300()" class="bg-blue-600 px-5 py-2 rounded-xl text-[10px] font-black btn-click">MUA</button>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="mt-10 pt-5 border-t border-white/5 text-center space-y-2 pb-10">
+                <p class="text-[10px] font-bold text-gray-500 uppercase tracking-widest italic">Bản quyền thuộc về Nguyễn Quốc Huy</p>
+                <p class="text-[8px] text-gray-600 uppercase">© 2026 SENSIOBMAX.IO - ALL RIGHTS RESERVED</p>
+            </footer>
+        </main>
+    </div>
+
+    <div id="menu-box" class="popup" onclick="hideAll()">
+        <div class="glass w-[85%] max-w-[340px] p-6 rounded-[2.5rem] space-y-3 border-t-4 border-blue-500" onclick="event.stopPropagation()">
+            <h3 class="text-center font-cyber text-blue-500 font-black italic uppercase text-xs">Quản Lý Hệ Thống</h3>
+            <div class="grid gap-2 font-bold text-[10px] uppercase italic">
+                <button onclick="hideAll()" class="p-4 bg-white/5 rounded-2xl text-blue-400 text-left flex items-center gap-3 btn-click"><span>🏠</span> Trang Chủ</button>
+                <button class="p-4 bg-white/5 rounded-2xl text-yellow-400 text-left flex items-center gap-3 btn-click"><span>💰</span> Dòng Tiền Hệ Thống</button>
+                <button class="p-4 bg-white/5 rounded-2xl text-purple-400 text-left flex items-center gap-3 btn-click"><span>🔗</span> Tiếp Thị Liên Kết</button>
+                <a href="https://zalo.me/0397208110" target="_blank" class="p-4 bg-white/5 rounded-2xl text-green-400 flex items-center gap-3 btn-click"><span>💬</span> Liên Hệ Admin</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="bank-box-100" class="popup" onclick="hideAll()">
+        <div class="glass w-[92%] max-w-[380px] p-6 rounded-[2.5rem] text-center border-t-4 border-blue-500" onclick="event.stopPropagation()">
+            <h3 class="font-cyber text-blue-500 font-black mb-5 uppercase italic text-sm text-white italic">Thanh Toán 100.000đ</h3>
+            <div class="bg-white p-2 rounded-2xl inline-block mb-5">
+                <img src="https://api.vietqr.io/image/970422-0397208110-3796D5.jpg?amount=100000&addInfo=THANH%20TOAN%20SENSI&accountName=NGUYEN%20QUOC%20HUY" class="w-56 h-56 rounded-xl">
+            </div>
+            <button onclick="hideAll()" class="w-full bg-blue-600 py-4 rounded-2xl font-black uppercase text-[10px] btn-click">Xác Nhận Đã Chuyển</button>
+        </div>
+    </div>
+
+    <div id="bank-box-300" class="popup" onclick="hideAll()">
+        <div class="glass w-[92%] max-w-[380px] p-6 rounded-[2.5rem] text-center border-t-4 border-yellow-500" onclick="event.stopPropagation()">
+            <h3 class="font-cyber text-yellow-500 font-black mb-5 uppercase italic text-sm text-white italic">Thanh Toán 300.000đ</h3>
+            <div class="bg-white p-2 rounded-2xl inline-block mb-5 border-4 border-yellow-500/20">
+                <img src="https://api.vietqr.io/image/970422-0397208110-3796D5.jpg?amount=300000&addInfo=THANH%20TOAN%20VIP&accountName=NGUYEN%20QUOC%20HUY" class="w-56 h-56 rounded-xl">
+            </div>
+            <button onclick="hideAll()" class="w-full bg-yellow-600 py-4 rounded-2xl font-black uppercase text-[10px] btn-click">Xác Nhận Đã Chuyển</button>
+        </div>
+    </div>
+
+    <script>
+        function closeNotice() { document.getElementById('notice-box').style.display = 'none'; }
+        function showMenu() { hideAll(); document.getElementById('menu-box').style.display = 'flex'; }
+        function showBank100() { hideAll(); document.getElementById('bank-box-100').style.display = 'flex'; }
+        function showBank300() { hideAll(); document.getElementById('bank-box-300').style.display = 'flex'; }
+        function hideAll() { 
+            document.getElementById('menu-box').style.display = 'none'; 
+            document.getElementById('bank-box-100').style.display = 'none';
+            document.getElementById('bank-box-300').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
+ 
